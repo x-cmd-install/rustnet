@@ -1,4 +1,4 @@
-- repo: manjaro_unstable
+- repo: parabola
   subrepo: extra
   srcname: rustnet
   binname: rustnet
@@ -9,13 +9,24 @@
   summary: Real-time network monitoring TUI with process identification via eBPF and deep packet inspection
   licenses:
     - Apache-2.0
+- repo: nix_unstable
+  srcname: rustnet
+  visiblename: rustnet
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: High-performance, cross-platform network monitoring terminal UI tool built with Rust
+  maintainers:
+    - nixpkgs-maintainer@varum.dk
+  licenses:
+    - Apache-2.0
 - repo: alpine_edge
   subrepo: community
   srcname: rustnet
   binname: rustnet
   visiblename: rustnet
   version: 1.7.0
-  origversion: 1.7.0-r0
+  origversion: 1.7.0-r1
   status: newest
   summary: process network monitoring for your terminal with deep packet inspection
   maintainers:
@@ -28,7 +39,7 @@
   binname: rustnet-bash-completion
   visiblename: rustnet-bash-completion
   version: 1.7.0
-  origversion: 1.7.0-r0
+  origversion: 1.7.0-r1
   status: newest
   summary: Bash completions for rustnet
   maintainers:
@@ -41,7 +52,7 @@
   binname: rustnet-doc
   visiblename: rustnet-doc
   version: 1.7.0
-  origversion: 1.7.0-r0
+  origversion: 1.7.0-r1
   status: newest
   summary: process network monitoring for your terminal with deep packet inspection (documentation)
   maintainers:
@@ -54,7 +65,7 @@
   binname: rustnet-fish-completion
   visiblename: rustnet-fish-completion
   version: 1.7.0
-  origversion: 1.7.0-r0
+  origversion: 1.7.0-r1
   status: newest
   summary: Fish completions for rustnet
   maintainers:
@@ -67,7 +78,7 @@
   binname: rustnet-zsh-completion
   visiblename: rustnet-zsh-completion
   version: 1.7.0
-  origversion: 1.7.0-r0
+  origversion: 1.7.0-r1
   status: newest
   summary: Zsh completions for rustnet
   maintainers:
@@ -168,6 +179,17 @@
   summary: Real-time network monitoring TUI with process identification via eBPF and deep packet inspection
   licenses:
     - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: rustnet
+  binname: rustnet
+  visiblename: rustnet
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: newest
+  summary: Real-time network monitoring TUI with process identification via eBPF and deep packet inspection
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: rustnet
   visiblename: rustnet
@@ -177,28 +199,6 @@
   summary: High-performance, cross-platform network monitoring terminal UI tool built with Rust
   maintainers:
     - nixpkgs-maintainer@varum.dk
-  licenses:
-    - Apache-2.0
-- repo: nix_unstable
-  srcname: rustnet
-  visiblename: rustnet
-  version: 1.6.0
-  origversion: null
-  status: outdated
-  summary: High-performance, cross-platform network monitoring terminal UI tool built with Rust
-  maintainers:
-    - nixpkgs-maintainer@varum.dk
-  licenses:
-    - Apache-2.0
-- repo: parabola
-  subrepo: extra
-  srcname: rustnet
-  binname: rustnet
-  visiblename: rustnet
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: newest
-  summary: Real-time network monitoring TUI with process identification via eBPF and deep packet inspection
   licenses:
     - Apache-2.0
 - repo: rosa_13
