@@ -38,7 +38,7 @@ Total: **219,582** lines of code across **231** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,278 · **Forks**: 251 · **Open issues**: 115 · **Contributors**: 14
+- **Stars**: 5,278 · **Forks**: 250 · **Open issues**: 115 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **219,582** lines of code across **231** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 44 | 2 | 5 | 1 | 39 |
-| last60d | 2026-09-30 | 1 | 94 | 3 | 9 | 1 | 75 |
-| 90d | 2026-08-31 | 1 | 135 | 4 | 13 | 2 | 131 |
-| last180d | 2026-06-02 | 4 | 310 | 6 | 38 | 6 | 309 |
-| 360d | 2025-12-04 | 10 | 519 | 9 | 78 | 13 | 543 |
-| last720d | 2024-12-09 | 26 | 576 | 9 | 102 | 13 | 861 |
+| 30d | 2026-10-31 | 0 | 43 | 2 | 3 | 1 | 0 |
+| last60d | 2026-10-01 | 1 | 93 | 3 | 9 | 1 | 0 |
+| 90d | 2026-09-01 | 1 | 133 | 4 | 13 | 2 | 0 |
+| last180d | 2026-06-03 | 4 | 309 | 6 | 38 | 6 | 0 |
+| 360d | 2025-12-05 | 10 | 519 | 9 | 78 | 13 | 0 |
+| last720d | 2024-12-10 | 26 | 576 | 9 | 102 | 13 | 861 |
 
 ## Release assets
 
@@ -82,18 +82,6 @@ Total: **219,582** lines of code across **231** files in the top 5 languages.
 | [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_Windows_32-bit.msi) | 2.4 MiB | `native/win/x64` |
 | [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_Windows_64-bit.msi) | 2.5 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/rustnet). **16** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.7.0` | ✅ latest |
-| Homebrew | `1.7.0` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-| Void | `1.7.0` | ✅ latest |
-| Alpine edge | `1.7.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rustnet` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:17:21Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:06:36Z._
