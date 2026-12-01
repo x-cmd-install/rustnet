@@ -14,15 +14,15 @@ x install rustnet
 
 ## 代码洞察
 
-合计: **219,582** 行代码（覆盖前 5 种语言、共 **231** 个文件）。
+合计: **219,849** 行代码（覆盖前 5 种语言、共 **231** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 85,394 | 3,914 | 8,742 | 207 |
+| Rust | 85,601 | 3,919 | 8,749 | 207 |
 | Python | 587 | 31 | 111 | 6 |
+| Sh | 414 | 126 | 81 | 7 |
 | Toml | 375 | 61 | 53 | 6 |
-| Sh | 357 | 124 | 78 | 7 |
 
 ## 源代码
 
@@ -32,8 +32,8 @@ x install rustnet
 
 ## 发布
 
-- **最新版本**: `v1.7.0` (2026-10-06)
-- **最近提交**: 2026-11-28
+- **最新版本**: `v1.8.0` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 22 个
 
 ## 流行度
@@ -42,45 +42,45 @@ x install rustnet
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 576 · **开放 PR**: 9 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 861
+- **发布数**: 27 · **已合并 PR**: 588 · **开放 PR**: 8 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 873
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 43 | 2 | 3 | 1 | 0 |
-| last60d | 2026-10-01 | 1 | 93 | 3 | 9 | 1 | 0 |
-| 90d | 2026-09-01 | 1 | 133 | 4 | 13 | 2 | 0 |
-| last180d | 2026-06-03 | 4 | 309 | 6 | 38 | 6 | 0 |
-| 360d | 2025-12-05 | 10 | 519 | 9 | 78 | 13 | 0 |
-| last720d | 2024-12-10 | 26 | 576 | 9 | 102 | 13 | 861 |
+| 30d | 2026-11-01 | 1 | 53 | 1 | 3 | 1 | 51 |
+| last60d | 2026-10-02 | 2 | 101 | 2 | 9 | 1 | 87 |
+| 90d | 2026-09-02 | 2 | 143 | 3 | 13 | 2 | 143 |
+| last180d | 2026-06-04 | 5 | 321 | 5 | 38 | 6 | 321 |
+| 360d | 2025-12-06 | 11 | 528 | 8 | 78 | 13 | 555 |
+| last720d | 2024-12-11 | 27 | 588 | 8 | 102 | 13 | 873 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rustnet-v1.7.0-aarch64-apple-darwin.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-apple-darwin.tar.gz) | 2.4 MiB | `native/darwin/arm64` |
-| [rustnet-v1.7.0-aarch64-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-linux-android-musl.tar.gz) | 2.8 MiB | `native/linux/arm64/musl` |
-| [rustnet-v1.7.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-unknown-linux-gnu.tar.gz) | 2.9 MiB | `native/linux/arm64/glibc` |
-| [rustnet-v1.7.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-unknown-linux-musl.tar.gz) | 3.4 MiB | `native/linux/arm64/musl` |
-| [rustnet-v1.7.0-armv7-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-armv7-linux-android-musl.tar.gz) | 3.0 MiB | `native/linux/arm/musl` |
-| [rustnet-v1.7.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-armv7-unknown-linux-gnueabihf.tar.gz) | 3.1 MiB | `native/linux/arm/glibc` |
-| [rustnet-v1.7.0-i686-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-i686-linux-android-musl.tar.gz) | 3.1 MiB | `native/linux/x86/musl` |
-| [rustnet-v1.7.0-i686-pc-windows-msvc.zip](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-i686-pc-windows-msvc.zip) | 2.4 MiB | `native/win/x64` |
-| [rustnet-v1.7.0-x86_64-apple-darwin.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-apple-darwin.tar.gz) | 2.5 MiB | `native/darwin/x64` |
-| [rustnet-v1.7.0-x86_64-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-linux-android-musl.tar.gz) | 3.0 MiB | `native/linux/x64/musl` |
-| [rustnet-v1.7.0-x86_64-pc-windows-msvc.zip](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-pc-windows-msvc.zip) | 2.5 MiB | `native/win/x64` |
-| [rustnet-v1.7.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/x64/glibc` |
-| [rustnet-v1.7.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-unknown-linux-musl.tar.gz) | 3.6 MiB | `native/linux/x64/musl` |
-| [Rustnet_LinuxDEB_amd64.deb](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_LinuxDEB_amd64.deb) | 2.3 MiB | `native/linux/x64` |
-| [Rustnet_LinuxDEB_arm64.deb](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_LinuxDEB_arm64.deb) | 2.1 MiB | `native/linux/arm64` |
-| [Rustnet_LinuxDEB_armhf.deb](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_LinuxDEB_armhf.deb) | 2.2 MiB | `native/linux/arm` |
-| [Rustnet_LinuxRPM_aarch64.rpm](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_LinuxRPM_aarch64.rpm) | 2.3 MiB | `native/linux/arm64` |
-| [Rustnet_LinuxRPM_x86_64.rpm](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_LinuxRPM_x86_64.rpm) | 2.5 MiB | `native/linux/x64` |
-| [Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_macOS_AppleSilicon.dmg) | 2.3 MiB | `native/darwin/x64` |
-| [Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_macOS_Intel.dmg) | 2.5 MiB | `native/darwin/x64` |
-| [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_Windows_32-bit.msi) | 2.4 MiB | `native/win/x64` |
-| [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.7.0/Rustnet_Windows_64-bit.msi) | 2.5 MiB | `native/win/x64` |
+| [rustnet-v1.8.0-aarch64-apple-darwin.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-apple-darwin.tar.gz) | 2.6 MiB | `native/darwin/arm64` |
+| [rustnet-v1.8.0-aarch64-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-linux-android-musl.tar.gz) | 3.1 MiB | `native/linux/arm64/musl` |
+| [rustnet-v1.8.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-unknown-linux-gnu.tar.gz) | 3.2 MiB | `native/linux/arm64/glibc` |
+| [rustnet-v1.8.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-unknown-linux-musl.tar.gz) | 3.7 MiB | `native/linux/arm64/musl` |
+| [rustnet-v1.8.0-armv7-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-armv7-linux-android-musl.tar.gz) | 3.2 MiB | `native/linux/arm/musl` |
+| [rustnet-v1.8.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-armv7-unknown-linux-gnueabihf.tar.gz) | 3.4 MiB | `native/linux/arm/glibc` |
+| [rustnet-v1.8.0-i686-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-linux-android-musl.tar.gz) | 3.4 MiB | `native/linux/x86/musl` |
+| [rustnet-v1.8.0-i686-pc-windows-msvc.zip](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-pc-windows-msvc.zip) | 2.6 MiB | `native/win/x64` |
+| [rustnet-v1.8.0-x86_64-apple-darwin.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-apple-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
+| [rustnet-v1.8.0-x86_64-linux-android-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-linux-android-musl.tar.gz) | 3.3 MiB | `native/linux/x64/musl` |
+| [rustnet-v1.8.0-x86_64-pc-windows-msvc.zip](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-pc-windows-msvc.zip) | 2.7 MiB | `native/win/x64` |
+| [rustnet-v1.8.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-unknown-linux-gnu.tar.gz) | 3.4 MiB | `native/linux/x64/glibc` |
+| [rustnet-v1.8.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-unknown-linux-musl.tar.gz) | 3.9 MiB | `native/linux/x64/musl` |
+| [Rustnet_LinuxDEB_amd64.deb](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_amd64.deb) | 2.5 MiB | `native/linux/x64` |
+| [Rustnet_LinuxDEB_arm64.deb](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_arm64.deb) | 2.3 MiB | `native/linux/arm64` |
+| [Rustnet_LinuxDEB_armhf.deb](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_armhf.deb) | 2.4 MiB | `native/linux/arm` |
+| [Rustnet_LinuxRPM_aarch64.rpm](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxRPM_aarch64.rpm) | 2.6 MiB | `native/linux/arm64` |
+| [Rustnet_LinuxRPM_x86_64.rpm](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxRPM_x86_64.rpm) | 2.7 MiB | `native/linux/x64` |
+| [Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_macOS_AppleSilicon.dmg) | 2.6 MiB | `native/darwin/x64` |
+| [Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_macOS_Intel.dmg) | 2.7 MiB | `native/darwin/x64` |
+| [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_32-bit.msi) | 2.6 MiB | `native/win/x64` |
+| [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_64-bit.msi) | 2.7 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -91,4 +91,4 @@ rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:06:37Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:41:27Z._
