@@ -14,15 +14,15 @@ x install rustnet
 
 ## 代码洞察
 
-合计: **219,849** 行代码（覆盖前 5 种语言、共 **231** 个文件）。
+合计: **219,981** 行代码（覆盖前 5 种语言、共 **232** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 85,601 | 3,919 | 8,749 | 207 |
+| Rust | 85,731 | 3,922 | 8,762 | 208 |
 | Python | 587 | 31 | 111 | 6 |
 | Sh | 414 | 126 | 81 | 7 |
-| Toml | 375 | 61 | 53 | 6 |
+| Toml | 377 | 63 | 54 | 6 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install rustnet
 ## 发布
 
 - **最新版本**: `v1.8.0` (2026-11-30)
-- **最近提交**: 2026-12-01
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 5,278 · **Fork**: 250 · **开放 issue**: 115 · **贡献者**: 14
+- **Star**: 5,282 · **Fork**: 250 · **开放 issue**: 115 · **贡献者**: 14
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 588 · **开放 PR**: 8 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 873
+- **发布数**: 27 · **已合并 PR**: 591 · **开放 PR**: 8 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 876
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 53 | 1 | 3 | 1 | 51 |
-| last60d | 2026-10-02 | 2 | 101 | 2 | 9 | 1 | 87 |
-| 90d | 2026-09-02 | 2 | 143 | 3 | 13 | 2 | 143 |
-| last180d | 2026-06-04 | 5 | 321 | 5 | 38 | 6 | 321 |
-| 360d | 2025-12-06 | 11 | 528 | 8 | 78 | 13 | 555 |
-| last720d | 2024-12-11 | 27 | 588 | 8 | 102 | 13 | 873 |
+| 30d | 2026-11-02 | 1 | 55 | 1 | 3 | 1 | 54 |
+| last60d | 2026-10-03 | 2 | 101 | 2 | 9 | 1 | 90 |
+| 90d | 2026-09-03 | 2 | 143 | 3 | 13 | 2 | 146 |
+| last180d | 2026-06-05 | 5 | 324 | 5 | 38 | 5 | 324 |
+| 360d | 2025-12-07 | 11 | 530 | 8 | 78 | 13 | 558 |
+| last720d | 2024-12-12 | 27 | 591 | 8 | 102 | 13 | 876 |
 
 ## Release 资产
 
@@ -82,6 +82,18 @@ x install rustnet
 | [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_32-bit.msi) | 2.6 MiB | `native/win/x64` |
 | [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_64-bit.msi) | 2.7 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rustnet) 上共有 **26** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `1.8.0` | ✅ latest |
+| Homebrew | `1.8.0` | ✅ latest |
+| Nix unstable | `1.6.0` | ⚠️ outdated |
+| Void | `1.8.0` | ✅ latest |
+| Alpine edge | `1.8.0` | ✅ latest |
+
 ## 改进这些数据
 
 rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rustnet` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +103,4 @@ rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:41:27Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:32:10Z._
