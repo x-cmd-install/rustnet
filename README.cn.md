@@ -38,22 +38,22 @@ x install rustnet
 
 ## 流行度
 
-- **Star**: 5,282 · **Fork**: 250 · **开放 issue**: 115 · **贡献者**: 14
+- **Star**: 5,379 · **Fork**: 257 · **开放 issue**: 115 · **贡献者**: 14
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 591 · **开放 PR**: 8 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 876
+- **发布数**: 27 · **已合并 PR**: 591 · **开放 PR**: 9 · **已关闭 issue**: 102 · **开放 issue**: 13 · **提交数**: 876
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 55 | 1 | 3 | 1 | 54 |
-| last60d | 2026-10-03 | 2 | 101 | 2 | 9 | 1 | 90 |
-| 90d | 2026-09-03 | 2 | 143 | 3 | 13 | 2 | 146 |
-| last180d | 2026-06-05 | 5 | 324 | 5 | 38 | 5 | 324 |
-| 360d | 2025-12-07 | 11 | 530 | 8 | 78 | 13 | 558 |
-| last720d | 2024-12-12 | 27 | 591 | 8 | 102 | 13 | 876 |
+| 30d | 2026-11-04 | 1 | 53 | 2 | 2 | 1 | 54 |
+| last60d | 2026-10-05 | 2 | 95 | 3 | 9 | 1 | 90 |
+| 90d | 2026-09-05 | 2 | 142 | 3 | 13 | 2 | 146 |
+| last180d | 2026-06-07 | 5 | 324 | 6 | 38 | 5 | 324 |
+| 360d | 2025-12-09 | 10 | 529 | 9 | 78 | 13 | 558 |
+| last720d | 2024-12-14 | 27 | 591 | 9 | 102 | 13 | 876 |
 
 ## Release 资产
 
@@ -82,18 +82,6 @@ x install rustnet
 | [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_32-bit.msi) | 2.6 MiB | `native/win/x64` |
 | [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_64-bit.msi) | 2.7 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rustnet) 上共有 **26** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `1.8.0` | ✅ latest |
-| Homebrew | `1.8.0` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-| Void | `1.8.0` | ✅ latest |
-| Alpine edge | `1.8.0` | ✅ latest |
-
 ## 改进这些数据
 
 rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rustnet` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +91,4 @@ rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T21:32:10Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:19:41Z._
