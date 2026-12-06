@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed.
+See which apps are talking to the internet, where your traffic goes, and when connections break — a passive, sandboxed terminal network monitor.
 
 [![x-cmd/install — rustnet Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rustnet.svg)](https://x-cmd.com/install/rustnet)
 
@@ -14,12 +14,12 @@ x install rustnet
 
 ## Code insight
 
-Total: **219,981** lines of code across **232** files in the top 5 languages.
+Total: **222,903** lines of code across **233** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 85,731 | 3,922 | 8,762 | 208 |
+| Rust | 88,653 | 3,951 | 9,004 | 209 |
 | Python | 587 | 31 | 111 | 6 |
 | Sh | 414 | 126 | 81 | 7 |
 | Toml | 377 | 63 | 54 | 6 |
@@ -33,27 +33,27 @@ Total: **219,981** lines of code across **232** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-30)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 5,512 · **Forks**: 260 · **Open issues**: 115 · **Contributors**: 14
+- **Stars**: 5,557 · **Forks**: 262 · **Open issues**: 115 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 591 · **Open PRs**: 10 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 876
+- **Releases**: 27 · **Merged PRs**: 595 · **Open PRs**: 9 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 880
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 51 | 3 | 2 | 1 | 54 |
-| last60d | 2026-10-06 | 2 | 88 | 4 | 9 | 1 | 90 |
-| 90d | 2026-09-06 | 2 | 141 | 4 | 13 | 2 | 146 |
-| last180d | 2026-06-08 | 5 | 324 | 7 | 38 | 5 | 324 |
-| 360d | 2025-12-10 | 10 | 529 | 10 | 78 | 13 | 558 |
-| last720d | 2024-12-15 | 27 | 591 | 10 | 102 | 13 | 876 |
+| 30d | 2026-11-06 | 1 | 51 | 2 | 2 | 1 | 58 |
+| last60d | 2026-10-07 | 1 | 91 | 3 | 8 | 1 | 94 |
+| 90d | 2026-09-07 | 2 | 145 | 3 | 13 | 2 | 150 |
+| last180d | 2026-06-09 | 5 | 327 | 6 | 38 | 5 | 328 |
+| 360d | 2025-12-11 | 10 | 533 | 9 | 78 | 13 | 562 |
+| last720d | 2024-12-16 | 27 | 595 | 9 | 102 | 13 | 880 |
 
 ## Release assets
 
@@ -82,18 +82,6 @@ Total: **219,981** lines of code across **232** files in the top 5 languages.
 | [Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_32-bit.msi) | 2.6 MiB | `native/win/x64` |
 | [Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_64-bit.msi) | 2.7 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/rustnet). **15** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.8.0` | ✅ latest |
-| Homebrew | `1.8.0` | ✅ latest |
-| Nix unstable | `1.6.0` | ⚠️ outdated |
-| Void | `1.8.0` | ✅ latest |
-| Alpine edge | `1.8.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rustnet` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T01:29:53Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:23:13Z._
