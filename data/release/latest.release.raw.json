@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2778661,
       "digest": "sha256:0a1face30176ade7824a3bf71f1e4708d0944a3ea9228ded09d0402c153463d6",
-      "download_count": 223,
+      "download_count": 265,
       "created_at": "2026-11-30T19:13:45Z",
       "updated_at": "2026-11-30T19:13:46Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3241648,
       "digest": "sha256:2cf7814a46b32413a0b60c8414bf6cab43d33ae698c90d093ceceb35c177fd9e",
-      "download_count": 25,
+      "download_count": 29,
       "created_at": "2026-11-30T19:13:47Z",
       "updated_at": "2026-11-30T19:13:47Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-linux-android-musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3349043,
       "digest": "sha256:c4f0e04f22e4446b2c8a4a7964434390be73baeae6184362550c3426d3df560a",
-      "download_count": 37,
+      "download_count": 51,
       "created_at": "2026-11-30T19:13:48Z",
       "updated_at": "2026-11-30T19:13:49Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3876109,
       "digest": "sha256:c31b8ddb086a927ba4ad41f65e9f1bb31d0a286094fb8fc567157ec9d26dbd73",
-      "download_count": 63,
+      "download_count": 79,
       "created_at": "2026-11-30T19:13:50Z",
       "updated_at": "2026-11-30T19:13:50Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-unknown-linux-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3407402,
       "digest": "sha256:c9e8fa94e7f341744bb2fe34eae6ab01bec7c7956eef3ed5bd744d0b472dc4d4",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-11-30T19:13:51Z",
       "updated_at": "2026-11-30T19:13:51Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-armv7-linux-android-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3585598,
       "digest": "sha256:4cb46b0580b982bd862874fe5b334023d7e8ef286afecfead40749fb4c11b1e1",
-      "download_count": 15,
+      "download_count": 24,
       "created_at": "2026-11-30T19:13:52Z",
       "updated_at": "2026-11-30T19:13:52Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3530168,
       "digest": "sha256:703a3c1701f4037741684485cefe94715657200bb856f09e37938966e807b31e",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-30T19:13:54Z",
       "updated_at": "2026-11-30T19:13:54Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-linux-android-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2751387,
       "digest": "sha256:9e16340b0ad2c3a82085c8678e7ef6617326c1f3773e85a91cbd0c2ee04d11da",
-      "download_count": 83,
+      "download_count": 115,
       "created_at": "2026-11-30T19:13:55Z",
       "updated_at": "2026-11-30T19:13:56Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-i686-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2921429,
       "digest": "sha256:11dd405ce168b5652a9f1336ba7d83ba9732b2ae0e25743380d5b7cadd8c9186",
-      "download_count": 37,
+      "download_count": 50,
       "created_at": "2026-11-30T19:13:56Z",
       "updated_at": "2026-11-30T19:13:57Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-apple-darwin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3460032,
       "digest": "sha256:6d9abb40069a0d14ced6bc1e1ee383830aa3985fecc88f5209688217adc6357c",
-      "download_count": 27,
+      "download_count": 32,
       "created_at": "2026-11-30T19:13:58Z",
       "updated_at": "2026-11-30T19:13:58Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-linux-android-musl.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2832879,
       "digest": "sha256:8d74294876f14796532a419439d48865595fbda38693f5f0036e5acfbe436f67",
-      "download_count": 393,
+      "download_count": 469,
       "created_at": "2026-11-30T19:13:59Z",
       "updated_at": "2026-11-30T19:14:00Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-pc-windows-msvc.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 3540268,
       "digest": "sha256:d9f68ebb33cc3b22cb4f3d5cf1fd1f346fdb0831d629e9a34aa6006c02013b78",
-      "download_count": 158,
+      "download_count": 205,
       "created_at": "2026-11-30T19:14:01Z",
       "updated_at": "2026-11-30T19:14:02Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 4108523,
       "digest": "sha256:91eea87fa5cb74724cff6224de68ef6b28614ef825c9368a2a206cc5eb9f1299",
-      "download_count": 114,
+      "download_count": 149,
       "created_at": "2026-11-30T19:14:03Z",
       "updated_at": "2026-11-30T19:14:03Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2642304,
       "digest": "sha256:1b451112f88d43af15fd2771847c7029ec5e60ec2805764f634b2126f8d39e5e",
-      "download_count": 85,
+      "download_count": 109,
       "created_at": "2026-11-30T19:17:18Z",
       "updated_at": "2026-11-30T19:17:19Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_amd64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2375480,
       "digest": "sha256:cc7837aa5cbefce60977291acc5c2818a424eed99be56110ad76b2b273fb4daa",
-      "download_count": 38,
+      "download_count": 45,
       "created_at": "2026-11-30T19:17:20Z",
       "updated_at": "2026-11-30T19:17:20Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_arm64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2564356,
       "digest": "sha256:6ab885c3fdf35bda712867b1d54d641e82217d3502038d760faa2b2ba6b7f177",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-30T19:17:22Z",
       "updated_at": "2026-11-30T19:17:22Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxDEB_armhf.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 2684937,
       "digest": "sha256:d82567fed0e91e54f8c5c6e55a6d3d0fa2b897780392aaec43c513587a7009c1",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2026-11-30T19:17:24Z",
       "updated_at": "2026-11-30T19:17:24Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxRPM_aarch64.rpm"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2824724,
       "digest": "sha256:04705362bf769495563de70d6577f8faf5fa0f792c1900c09e717994d57bb0e3",
-      "download_count": 29,
+      "download_count": 37,
       "created_at": "2026-11-30T19:17:26Z",
       "updated_at": "2026-11-30T19:17:27Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_LinuxRPM_x86_64.rpm"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2709403,
       "digest": "sha256:2ff08f79512654ff7da500944d50895f328a1695ce6359f8668aa8981726d616",
-      "download_count": 44,
+      "download_count": 54,
       "created_at": "2026-11-30T19:20:49Z",
       "updated_at": "2026-11-30T19:20:50Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_macOS_AppleSilicon.dmg"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 2848149,
       "digest": "sha256:edd852682fc4533243389e5d2a813c35e89bf27a9f99e0ee1674d9b7a52949ee",
-      "download_count": 26,
+      "download_count": 33,
       "created_at": "2026-11-30T19:21:21Z",
       "updated_at": "2026-11-30T19:21:22Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_macOS_Intel.dmg"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2744320,
       "digest": "sha256:69f7377635fcecbffc58357d88e4fa40dccbe4fa19f0a2c0a61d1930b2c3b9f6",
-      "download_count": 83,
+      "download_count": 107,
       "created_at": "2026-11-30T19:17:03Z",
       "updated_at": "2026-11-30T19:17:03Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_32-bit.msi"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2834432,
       "digest": "sha256:09596e37e94d0b570e73f258630135da5b432e743e40ed4619c94f54a23cf10d",
-      "download_count": 390,
+      "download_count": 508,
       "created_at": "2026-11-30T19:16:54Z",
       "updated_at": "2026-11-30T19:16:54Z",
       "browser_download_url": "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/Rustnet_Windows_64-bit.msi"
