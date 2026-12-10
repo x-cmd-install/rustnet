@@ -33,27 +33,27 @@ Total: **223,112** lines of code across **233** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-30)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 5,635 · **Forks**: 266 · **Open issues**: 115 · **Contributors**: 15
+- **Stars**: 5,652 · **Forks**: 265 · **Open issues**: 115 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 605 · **Open PRs**: 9 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 890
+- **Releases**: 27 · **Merged PRs**: 607 · **Open PRs**: 12 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 892
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 57 | 2 | 2 | 1 | 53 |
-| last60d | 2026-10-10 | 1 | 98 | 3 | 8 | 1 | 98 |
-| 90d | 2026-09-10 | 2 | 153 | 3 | 13 | 2 | 158 |
-| last180d | 2026-06-12 | 5 | 333 | 6 | 38 | 5 | 330 |
-| 360d | 2025-12-14 | 10 | 539 | 9 | 78 | 13 | 567 |
-| last720d | 2024-12-19 | 27 | 605 | 9 | 102 | 13 | 890 |
+| 30d | 2026-11-10 | 1 | 58 | 5 | 2 | 1 | 55 |
+| last60d | 2026-10-11 | 1 | 100 | 6 | 8 | 1 | 100 |
+| 90d | 2026-09-11 | 2 | 155 | 6 | 13 | 2 | 160 |
+| last180d | 2026-06-13 | 5 | 335 | 9 | 38 | 5 | 332 |
+| 360d | 2025-12-15 | 10 | 540 | 12 | 78 | 13 | 569 |
+| last720d | 2024-12-20 | 27 | 607 | 12 | 102 | 13 | 892 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:23:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:24:20Z._
