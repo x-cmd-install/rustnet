@@ -33,27 +33,27 @@ Total: **227,943** lines of code across **234** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-30)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-17
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 5,761 · **Forks**: 269 · **Open issues**: 115 · **Contributors**: 15
+- **Stars**: 5,769 · **Forks**: 271 · **Open issues**: 115 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 615 · **Open PRs**: 21 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 900
+- **Releases**: 27 · **Merged PRs**: 616 · **Open PRs**: 22 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 901
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 56 | 13 | 1 | 0 | 56 |
-| last60d | 2026-10-18 | 1 | 97 | 14 | 7 | 1 | 96 |
-| 90d | 2026-09-18 | 2 | 157 | 15 | 12 | 2 | 159 |
-| last180d | 2026-06-20 | 4 | 324 | 17 | 24 | 3 | 332 |
-| 360d | 2025-12-22 | 10 | 542 | 21 | 72 | 13 | 569 |
-| last720d | 2024-12-27 | 27 | 615 | 21 | 102 | 13 | 900 |
+| 30d | 2026-11-18 | 1 | 57 | 14 | 1 | 0 | 57 |
+| last60d | 2026-10-19 | 1 | 93 | 15 | 5 | 1 | 97 |
+| 90d | 2026-09-19 | 2 | 158 | 16 | 12 | 2 | 160 |
+| last180d | 2026-06-21 | 4 | 325 | 18 | 24 | 3 | 333 |
+| 360d | 2025-12-23 | 10 | 542 | 22 | 72 | 13 | 570 |
+| last720d | 2024-12-28 | 27 | 616 | 22 | 102 | 13 | 901 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:27:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:15:18Z._
