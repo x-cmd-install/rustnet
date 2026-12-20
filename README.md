@@ -38,7 +38,7 @@ Total: **227,943** lines of code across **234** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,770 · **Forks**: 271 · **Open issues**: 115 · **Contributors**: 15
+- **Stars**: 5,776 · **Forks**: 271 · **Open issues**: 115 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **227,943** lines of code across **234** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 56 | 14 | 1 | 0 | 57 |
-| last60d | 2026-10-20 | 1 | 92 | 15 | 5 | 1 | 97 |
-| 90d | 2026-09-20 | 2 | 158 | 16 | 12 | 2 | 160 |
-| last180d | 2026-06-22 | 4 | 325 | 18 | 23 | 3 | 333 |
-| 360d | 2025-12-24 | 10 | 541 | 22 | 72 | 13 | 570 |
-| last720d | 2024-12-29 | 27 | 616 | 22 | 102 | 13 | 901 |
+| 30d | 2026-11-20 | 1 | 55 | 14 | 1 | 0 | 57 |
+| last60d | 2026-10-21 | 1 | 91 | 15 | 5 | 1 | 97 |
+| 90d | 2026-09-21 | 2 | 153 | 16 | 11 | 2 | 160 |
+| last180d | 2026-06-23 | 4 | 325 | 18 | 23 | 3 | 333 |
+| 360d | 2025-12-25 | 10 | 540 | 22 | 72 | 13 | 570 |
+| last720d | 2024-12-30 | 27 | 616 | 22 | 102 | 13 | 901 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:06:18Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:21Z._
