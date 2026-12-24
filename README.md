@@ -38,22 +38,22 @@ Total: **227,955** lines of code across **234** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,813 · **Forks**: 274 · **Open issues**: 115 · **Contributors**: 16
+- **Stars**: 5,925 · **Forks**: 281 · **Open issues**: 115 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 620 · **Open PRs**: 20 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 905
+- **Releases**: 27 · **Merged PRs**: 621 · **Open PRs**: 21 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 905
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 53 | 12 | 1 | 0 | 49 |
-| last60d | 2026-10-24 | 1 | 93 | 13 | 5 | 1 | 94 |
-| 90d | 2026-09-24 | 2 | 156 | 14 | 11 | 2 | 143 |
-| last180d | 2026-06-26 | 4 | 324 | 16 | 19 | 3 | 323 |
-| 360d | 2025-12-28 | 10 | 542 | 20 | 72 | 13 | 565 |
-| last720d | 2025-01-02 | 27 | 620 | 20 | 102 | 13 | 905 |
+| 30d | 2026-11-24 | 1 | 53 | 13 | 1 | 0 | 49 |
+| last60d | 2026-10-25 | 1 | 94 | 14 | 5 | 1 | 94 |
+| 90d | 2026-09-25 | 2 | 147 | 15 | 11 | 1 | 143 |
+| last180d | 2026-06-27 | 4 | 323 | 17 | 19 | 3 | 323 |
+| 360d | 2025-12-29 | 10 | 539 | 21 | 72 | 13 | 565 |
+| last720d | 2025-01-03 | 27 | 621 | 21 | 102 | 13 | 905 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:56:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:00:44Z._
