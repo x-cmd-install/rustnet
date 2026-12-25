@@ -14,12 +14,12 @@ x install rustnet
 
 ## Code insight
 
-Total: **227,955** lines of code across **234** files in the top 5 languages.
+Total: **228,082** lines of code across **234** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 93,705 | 4,113 | 9,238 | 210 |
+| Rust | 93,832 | 4,120 | 9,255 | 210 |
 | Python | 587 | 31 | 111 | 6 |
 | Sh | 414 | 126 | 81 | 7 |
 | Toml | 377 | 62 | 54 | 6 |
@@ -33,27 +33,27 @@ Total: **227,955** lines of code across **234** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-30)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 5,925 · **Forks**: 281 · **Open issues**: 115 · **Contributors**: 16
+- **Stars**: 5,951 · **Forks**: 281 · **Open issues**: 116 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 621 · **Open PRs**: 21 · **Closed issues**: 102 · **Open issues**: 13 · **Commits**: 905
+- **Releases**: 27 · **Merged PRs**: 622 · **Open PRs**: 21 · **Closed issues**: 102 · **Open issues**: 14 · **Commits**: 906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 53 | 13 | 1 | 0 | 49 |
-| last60d | 2026-10-25 | 1 | 94 | 14 | 5 | 1 | 94 |
-| 90d | 2026-09-25 | 2 | 147 | 15 | 11 | 1 | 143 |
-| last180d | 2026-06-27 | 4 | 323 | 17 | 19 | 3 | 323 |
-| 360d | 2025-12-29 | 10 | 539 | 21 | 72 | 13 | 565 |
-| last720d | 2025-01-03 | 27 | 621 | 21 | 102 | 13 | 905 |
+| 30d | 2026-11-25 | 1 | 51 | 13 | 1 | 1 | 50 |
+| last60d | 2026-10-26 | 1 | 94 | 14 | 5 | 2 | 95 |
+| 90d | 2026-09-26 | 2 | 146 | 15 | 11 | 2 | 144 |
+| last180d | 2026-06-28 | 4 | 323 | 17 | 19 | 4 | 324 |
+| 360d | 2025-12-30 | 10 | 539 | 21 | 72 | 14 | 566 |
+| last720d | 2025-01-04 | 27 | 622 | 21 | 102 | 14 | 906 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:00:44Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:25Z._
