@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 [![x-cmd/install — rustnet Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rustnet.svg)](https://x-cmd.com/install/rustnet)
 
@@ -14,12 +14,12 @@ x install rustnet
 
 ## Code insight
 
-Total: **229,637** lines of code across **236** files in the top 5 languages.
+Total: **229,776** lines of code across **236** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 95,387 | 4,162 | 9,334 | 212 |
+| Rust | 95,526 | 4,176 | 9,347 | 212 |
 | Python | 587 | 31 | 111 | 6 |
 | Sh | 414 | 126 | 81 | 7 |
 | Toml | 377 | 62 | 54 | 6 |
@@ -27,33 +27,33 @@ Total: **229,637** lines of code across **236** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/domcyrus/rustnet>
-- **Homepage**: <https://github.com/domcyrus/rustnet#quick-start>
+- **Homepage**: <https://domcyrus.github.io/rustnet/>
 - **License**: Apache-2.0
 
 ## Release
 
 - **Latest**: `v1.8.0` (2026-11-30)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 6,005 · **Forks**: 286 · **Open issues**: 116 · **Contributors**: 19
+- **Stars**: 6,011 · **Forks**: 287 · **Open issues**: 116 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 628 · **Open PRs**: 23 · **Closed issues**: 102 · **Open issues**: 14 · **Commits**: 912
+- **Releases**: 27 · **Merged PRs**: 631 · **Open PRs**: 21 · **Closed issues**: 102 · **Open issues**: 14 · **Commits**: 916
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 51 | 15 | 0 | 1 | 36 |
-| last60d | 2026-10-30 | 1 | 96 | 16 | 5 | 2 | 93 |
-| 90d | 2026-09-30 | 2 | 146 | 17 | 9 | 2 | 138 |
-| last180d | 2026-07-02 | 4 | 323 | 19 | 17 | 4 | 314 |
-| 360d | 2026-01-03 | 10 | 542 | 23 | 72 | 14 | 562 |
-| last720d | 2025-01-08 | 27 | 628 | 23 | 102 | 14 | 912 |
+| 30d | 2026-11-30 | 1 | 47 | 13 | 0 | 1 | 40 |
+| last60d | 2026-10-31 | 1 | 98 | 14 | 3 | 2 | 97 |
+| 90d | 2026-10-01 | 2 | 148 | 15 | 9 | 2 | 142 |
+| last180d | 2026-07-03 | 4 | 322 | 17 | 17 | 4 | 318 |
+| 360d | 2026-01-04 | 10 | 544 | 21 | 72 | 14 | 566 |
+| last720d | 2025-01-09 | 27 | 631 | 21 | 102 | 14 | 916 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for rustnet lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:05Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:06Z._

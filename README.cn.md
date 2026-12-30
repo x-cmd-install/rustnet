@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 
 [![x-cmd/install — rustnet Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rustnet.svg?lang=zh)](https://x-cmd.com/install/rustnet)
 
@@ -14,12 +14,12 @@ x install rustnet
 
 ## 代码洞察
 
-合计: **229,637** 行代码（覆盖前 5 种语言、共 **236** 个文件）。
+合计: **229,776** 行代码（覆盖前 5 种语言、共 **236** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | CHeader | 132,489 | 47 | 17,623 | 5 |
-| Rust | 95,387 | 4,162 | 9,334 | 212 |
+| Rust | 95,526 | 4,176 | 9,347 | 212 |
 | Python | 587 | 31 | 111 | 6 |
 | Sh | 414 | 126 | 81 | 7 |
 | Toml | 377 | 62 | 54 | 6 |
@@ -27,33 +27,33 @@ x install rustnet
 ## 源代码
 
 - **上游仓库**: <https://github.com/domcyrus/rustnet>
-- **官网**: <https://github.com/domcyrus/rustnet#quick-start>
+- **官网**: <https://domcyrus.github.io/rustnet/>
 - **许可证**: Apache-2.0
 
 ## 发布
 
 - **最新版本**: `v1.8.0` (2026-11-30)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 6,005 · **Fork**: 286 · **开放 issue**: 116 · **贡献者**: 19
+- **Star**: 6,011 · **Fork**: 287 · **开放 issue**: 116 · **贡献者**: 19
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 628 · **开放 PR**: 23 · **已关闭 issue**: 102 · **开放 issue**: 14 · **提交数**: 912
+- **发布数**: 27 · **已合并 PR**: 631 · **开放 PR**: 21 · **已关闭 issue**: 102 · **开放 issue**: 14 · **提交数**: 916
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 51 | 15 | 0 | 1 | 36 |
-| last60d | 2026-10-30 | 1 | 96 | 16 | 5 | 2 | 93 |
-| 90d | 2026-09-30 | 2 | 146 | 17 | 9 | 2 | 138 |
-| last180d | 2026-07-02 | 4 | 323 | 19 | 17 | 4 | 314 |
-| 360d | 2026-01-03 | 10 | 542 | 23 | 72 | 14 | 562 |
-| last720d | 2025-01-08 | 27 | 628 | 23 | 102 | 14 | 912 |
+| 30d | 2026-11-30 | 1 | 47 | 13 | 0 | 1 | 40 |
+| last60d | 2026-10-31 | 1 | 98 | 14 | 3 | 2 | 97 |
+| 90d | 2026-10-01 | 2 | 148 | 15 | 9 | 2 | 142 |
+| last180d | 2026-07-03 | 4 | 322 | 17 | 17 | 4 | 318 |
+| 360d | 2026-01-04 | 10 | 544 | 21 | 72 | 14 | 566 |
+| last720d | 2025-01-09 | 27 | 631 | 21 | 102 | 14 | 916 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ rustnet 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:15:05Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:10:06Z._
