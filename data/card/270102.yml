@@ -1,0 +1,150 @@
+about:
+  description: "Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time."
+  license: Apache-2.0
+  homepage: https://domcyrus.github.io/rustnet/
+  head: 23e7718
+  archived: false
+  latestVersion: "v1.8.0"
+  latestRelease: "v1.8.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:07:21Z
+timeline:
+  created: 2025-04-27
+  lastCommit: 2027-01-02
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
+  lastPrerelease: 
+popularity:
+  star: 6028
+  watcher: 31
+  fork: 291
+  release: 27
+  contributor: 21
+  pullRequest: 714
+  issue: 116
+language:
+  Rust: 4309623
+  Python: 29396
+  C: 20714
+  Shell: 19832
+  Dockerfile: 4374
+  Tape: 3142
+totalBytes: 4387081
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 45
+    openPR: 15
+    closedIssue: 0
+    openIssue: 1
+    commit: 46
+  last60d:
+    since: 2026-11-03
+    release: 1
+    mergedPR: 100
+    openPR: 16
+    closedIssue: 3
+    openIssue: 2
+    commit: 103
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 146
+    openPR: 17
+    closedIssue: 9
+    openIssue: 2
+    commit: 148
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 323
+    openPR: 19
+    closedIssue: 16
+    openIssue: 4
+    commit: 324
+  last360d:
+    since: 2026-01-07
+    release: 10
+    mergedPR: 545
+    openPR: 23
+    closedIssue: 72
+    openIssue: 14
+    commit: 572
+  last720d:
+    since: 2025-01-12
+    release: 27
+    mergedPR: 637
+    openPR: 23
+    closedIssue: 102
+    openIssue: 14
+    commit: 922
+total:
+  release: 27
+  mergedPR: 637
+  openPR: 23
+  closedIssue: 102
+  openIssue: 14
+  commit: 922
+---
+path: /home/runner/.x-repo/github.com/domcyrus/rustnet
+collectedAt: 2027-01-02T06:07:25Z
+loc:
+  CHeader:
+    code: 132489
+    comments: 47
+    blanks: 17623
+    files: 5
+  Rust:
+    code: 97161
+    comments: 4233
+    blanks: 9468
+    files: 214
+  Python:
+    code: 615
+    comments: 32
+    blanks: 112
+    files: 7
+  Sh:
+    code: 414
+    comments: 126
+    blanks: 81
+    files: 7
+  Toml:
+    code: 377
+    comments: 62
+    blanks: 54
+    files: 6
+  C:
+    code: 152
+    comments: 30
+    blanks: 29
+    files: 3
+  RPMSpecfile:
+    code: 148
+    comments: 21
+    blanks: 26
+    files: 1
+  Dockerfile:
+    code: 43
+    comments: 48
+    blanks: 17
+    files: 1
+  Svg:
+    code: 40
+    comments: 0
+    blanks: 0
+    files: 4
+  Markdown:
+    code: 0
+    comments: 8227
+    blanks: 2871
+    files: 37
+total:
+  code: 232125
+  comments: 19247
+  blanks: 30965
+  files: 285
+---
+
+---
